@@ -4,4 +4,4 @@ A 24h BTC race bot: vol-scaled dip sniper. L1 computes vol60 as RMS of the last 
 
 Parameters: k_vol 3.8, anchor offset -79, TP +248, SL 145, stages 3, trough wait 8, rebound +20, trailing arm +130 / giveback 80, cooldown 120, entry window bars 60-1350, buy slippage 30, chunk $130/bar.
 
-Grade-local: pending.
+Grade-local: +$5.699638, 4 trades, win rate 100%, max drawdown 0.36%, 0 rejected, fee $0.314344, guardrails met, L1 regrade reproduced byte for byte.
